@@ -1,0 +1,5 @@
+In this section we discuss building a resource group on the Azure Cloud Platform through the [Azure Portal](https://portal.azure.com/). It is assumed user has an [Microsoft Azure](https://azure.microsoft.com/en-us/free) and logged in.
+
+Step 1. [Create or use existing resource group ](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/manage-resource-groups-portal). Using a resource group will allow the user to maintain a separate group of resources that may include, VMs and storage blob, that will be required for this project.
+
+Step 2. [Create a Linux Virtual Machine (VM)](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal). We use a Linux VM for this project, specifically the [Ubuntu Linux VM 18.04-LTS](https://azure.microsoft.com/en-us/resources/templates/101-vm-simple-linux/), as this particular kernel of Linux is the commonly used and easy to use.  
